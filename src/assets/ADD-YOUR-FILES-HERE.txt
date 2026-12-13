@@ -1,0 +1,8 @@
+bitmoji.webp           your Bitmoji, PNG or WebP (required)
+bitmoji-wave.webp      optional waving pose
+bitmoji-laptop.webp    optional sitting pose
+resume.pdf             your resume
+screens/project-1.webp project screenshots, numbered 1 to 4
+photo.jpg              your photograph
+bitmoji-walk.webp      full-body Bitmoji
+stickers/              Bitmoji mood pictures
