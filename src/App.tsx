@@ -4,7 +4,6 @@ import Intro from './sections/Intro'
 import About from './sections/About'
 import Skills from './sections/Skills'
 import Projects from './sections/Projects'
-import Work from './sections/Work'
 import Journey from './sections/Journey'
 import Contact from './sections/Contact'
 import Nav from './components/Nav'
@@ -51,7 +50,6 @@ export default function App() {
             <Skills onOpen={setOpen} />
             <Projects onOpen={setOpen} />
             <Journey />
-            <Work onOpen={setOpen} />
             <Contact />
           </main>
           {!intro && <Guide />}

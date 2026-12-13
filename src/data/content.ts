@@ -60,7 +60,7 @@ export const projects: Project[] = [
     description: 'Monitors and manages set-top boxes, using ESP32 and ADB to reach the devices, with a Flask and MySQL backend and a React interface.',
     tech: ['Python', 'Flask', 'MySQL', 'React', 'ESP32', 'ADB'],
     skills: ['Python', 'MySQL', 'React.js'],
-    github: 'https://github.com/Madiee1/Materialdesk',
+    github: 'https://github.com/Madiee1/smartV',
     live: '',
   },
   {
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     description: 'A dashboard for keeping an eye on streaming, built with Python, Flask, MySQL, React and Excel.',
     tech: ['Python', 'Flask', 'MySQL', 'React', 'Excel'],
     skills: ['Python', 'MySQL', 'React.js'],
-    github: 'https://github.com/Madiee1/smartV',
+    github: 'https://github.com/Madiee1',
     live: '',
   },
   {
@@ -80,7 +80,7 @@ export const projects: Project[] = [
     description: 'Helps students keep track of subscriptions and expenses with reminders.',
     tech: [],
     skills: [],
-    github: '',
+    github: 'https://github.com/Madiee1',
     live: '',
   },
 ]
