@@ -50,7 +50,7 @@ export const projects: Project[] = [
     description: 'Tests large language models against prompt injection and prompt leakage, and brings the findings from several tools into one evaluation.',
     tech: ['Python', 'Garak', 'Hugging Face', 'Transformers', 'Streamlit', 'Azure PyRIT', 'Promptfoo'],
     skills: ['Python', 'Artificial Intelligence', 'Machine Learning', 'LLM Security'],
-    github: '',
+    github: 'https://github.com/Madiee1/AIModelHub',
     live: '',
   },
   {
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     description: 'Monitors and manages set-top boxes, using ESP32 and ADB to reach the devices, with a Flask and MySQL backend and a React interface.',
     tech: ['Python', 'Flask', 'MySQL', 'React', 'ESP32', 'ADB'],
     skills: ['Python', 'MySQL', 'React.js'],
-    github: '',
+    github: 'https://github.com/Madiee1/Materialdesk',
     live: '',
   },
   {
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     description: 'A dashboard for keeping an eye on streaming, built with Python, Flask, MySQL, React and Excel.',
     tech: ['Python', 'Flask', 'MySQL', 'React', 'Excel'],
     skills: ['Python', 'MySQL', 'React.js'],
-    github: '',
+    github: 'https://github.com/Madiee1/smartV',
     live: '',
   },
   {
